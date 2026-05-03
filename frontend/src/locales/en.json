@@ -1,0 +1,166 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "ourWorks": "Our Works",
+    "contact": "Contact Us",
+    "admin": "Admin"
+  },
+  "language": {
+    "english": "English",
+    "sinhala": "Sinhala",
+    "tamil": "Tamil"
+  },
+  "home": {
+    "hero": {
+      "title": "Ministry of Environment",
+      "subtitle": "Sri Lanka",
+      "description": "Committed to protecting and preserving Sri Lanka's natural environment for future generations"
+    },
+    "officials": {
+      "title": "Officials",
+      "viewMore": "View More"
+    },
+    "overview": {
+      "title": "Provincial Work Overview",
+      "description": "Track development across all provinces",
+      "provinces": "Provinces",
+      "districts": "Districts",
+      "activeProjects": "Active Projects"
+    }
+  },
+  "ourWorks": {
+    "hero": {
+      "title": "Sri Lankan Provinces",
+      "description": "Select a province to view districts and works"
+    },
+    "provinceCard": {
+      "districts": "Districts",
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "ongoing": "Ongoing",
+      "districtProgress": "District Progress",
+      "viewDetails": "View Details"
+    },
+    "overview": {
+      "title": "Provincial Work Overview",
+      "description": "Track development across all provinces",
+      "provinces": "Provinces",
+      "districts": "Districts",
+      "activeProjects": "Active Projects"
+    }
+  },
+  "provinceDetails": {
+    "title": "Environmental projects by district",
+    "backToAll": "Back to All Provinces",
+    "district": {
+      "projects": "project",
+      "projects_plural": "projects",
+      "totalProjects": "Total Projects",
+      "noProjects": "No projects in",
+      "noProjectsDesc": "There are currently no environmental projects in this district."
+    },
+    "project": {
+      "budget": "Budget",
+      "completed": "Completed",
+      "started": "Started",
+      "plannedStart": "Planned Start",
+      "timeline": "Timeline",
+      "viewDetails": "View Project Details",
+      "notSpecified": "Not specified"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Admin Dashboard",
+      "welcome": "Welcome to Admin Dashboard",
+      "subtitle": "Manage environmental projects and monitor progress across Sri Lanka"
+    },
+    "projects": {
+      "title": "Project Management",
+      "addNew": "Add New Project",
+      "manage": "Manage Projects",
+      "noProjects": "No projects found",
+      "noProjectsDesc": "Start by adding your first environmental project",
+      "addProjectBtn": "Add New Project"
+    },
+    "projectForm": {
+      "addNew": "Add New Project",
+      "editProject": "Edit Project",
+      "title": "Project Title",
+      "titlePlaceholder": "Enter project title",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter project description",
+      "budget": "Budget",
+      "budgetPlaceholder": "Enter project budget",
+      "province": "Province",
+      "selectProvince": "Select Province",
+      "district": "District",
+      "selectDistrict": "Select District",
+      "status": "Status",
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "upcoming": "Upcoming",
+      "cancel": "Cancel",
+      "save": "Save Project",
+      "update": "Update Project"
+    },
+    "projectList": {
+      "title": "Environmental Projects",
+      "search": "Search projects...",
+      "filterByStatus": "Filter by Status",
+      "allStatuses": "All Statuses",
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "upcoming": "Upcoming",
+      "noProjects": "No projects found",
+      "tryDifferentFilter": "Try a different filter"
+    },
+    "projectCard": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "viewDetails": "View Details",
+      "budget": "Budget",
+      "district": "District",
+      "status": "Status",
+      "notSpecified": "Not specified"
+    },
+    "deleteModal": {
+      "title": "Delete Project",
+      "confirm": "Are you sure you want to delete this project?",
+      "warning": "This action cannot be undone.",
+      "cancel": "Cancel",
+      "delete": "Delete Project"
+    },
+    "stats": {
+      "totalProjects": "Total Projects",
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "upcoming": "Upcoming"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK",
+    "close": "Close",
+    "submit": "Submit",
+    "required": "Required",
+    "optional": "Optional"
+  }
+}
